@@ -55,7 +55,7 @@ If you would like to modify the source code, download the Displacement_strain_pl
 
 ## Cite
 If you use the package, please cite the latest release as:
-Adrien Broquet. AB-Ares/Te_HF_Conversion: 0.2.3 (Version 0.2.3). Zenodo. http://doi.org/10.5281/zenodo.4973893
+Adrien Broquet. AB-Ares/Te_HF_Conversion: 0.3.0 (Version 0.3.0). Zenodo. http://doi.org/10.5281/zenodo.4973893
 
 This package was created for [Broquet et al., 2020](https://doi.org/10.1029/2019GL086746), which you can also cite as
 ```
